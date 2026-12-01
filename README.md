@@ -193,7 +193,8 @@ AI_Enterprise_Intelligence_Platform
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/AI-Enterprise-Intelligence-Platform.git
+git clone https://github.com/sharau09/AI_Enterprise_Intelligence_Platform.git
+cd AI_Enterprise_Intelligence_Platform
 ```
 
 Move into the project
