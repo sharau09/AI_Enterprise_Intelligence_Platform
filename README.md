@@ -1,293 +1,50 @@
-<div align="center">
+# AI Enterprise Intelligence Platform
 
-# 🏢 AI Enterprise Intelligence Platform
+A Streamlit-based business analytics prototype that explores sales, profit, customer, inventory, marketing and employee datasets, with Plotly visualizations, downloadable reports and optional Gemini-generated business commentary.
 
-### 🚀 AI-Powered Business Analytics & Decision Support System
+## Implemented areas
+- KPI and sales analytics over the included CSV datasets.
+- Customer, product, inventory and employee views.
+- Forecast visualization from the generated `reports/sales_forecast.csv` artifact.
+- CSV, Excel and PDF report exports.
+- Gemini-backed executive commentary when an API key is configured.
+- Role-labelled demo login and activity logging.
 
-<img src="https://img.shields.io/badge/Python-3.11-blue?style=for-the-badge&logo=python"/>
-<img src="https://img.shields.io/badge/Streamlit-Dashboard-red?style=for-the-badge&logo=streamlit"/>
-<img src="https://img.shields.io/badge/Plotly-Interactive-green?style=for-the-badge&logo=plotly"/>
-<img src="https://img.shields.io/badge/Google-Gemini_AI-orange?style=for-the-badge&logo=google"/>
-<img src="https://img.shields.io/badge/License-MIT-success?style=for-the-badge"/>
-
----
-
-### 📊 Transforming Business Data into Intelligent Decisions
-
-</div>
-
----
-
-# 📌 Project Overview
-
-The **AI Enterprise Intelligence Platform** is an advanced Business Intelligence dashboard developed using **Python**, **Streamlit**, **Plotly**, **Machine Learning**, and **Google Gemini AI**.
-
-The platform enables organizations to monitor business performance, analyze sales trends, generate AI-powered insights, forecast future sales, and create executive reports—all from one centralized dashboard.
-
----
-
-# ✨ Key Features
-
-## 📊 Executive Dashboard
-
-- 💰 Revenue KPI
-- 📈 Profit KPI
-- 📊 Profit Margin
-- 🛒 Total Orders
-- 👥 Total Customers
-- 📦 Products Overview
-- 💵 Average Order Value
-- 🏷 Average Discount
-
----
-
-## 📈 Advanced Analytics
-
-- Monthly Sales Trend
-- Revenue Growth Analysis
-- Profit Growth Analysis
-- Sales by Category
-- Top Selling Products
-- Customer Distribution
-- Sales by City
-- Inventory Status
-- Employee Performance
-
----
-
-## 🤖 AI Business Intelligence
-
-Powered by **Google Gemini AI**
-
-- AI Business Assistant
-- Executive Decision Center
-- AI Strategy Generator
-- Business Recommendations
-- Executive Summary
-- Smart Decision Support
-
----
-
-## 📦 Inventory Management
-
-- Live Inventory Dashboard
-- Low Stock Alerts
-- Warehouse Monitoring
-- Reorder Alerts
-- Inventory Risk Detection
-
----
-
-## 👥 Customer Analytics
-
-- Customer Distribution
-- City-wise Analysis
-- Customer Insights
-- Top Customers
-
----
-
-## 👨‍💼 Employee Analytics
-
-- Employee Dashboard
-- Department Distribution
-- Performance Analysis
-- Salary Analytics
-
----
-
-## 📄 Report Generation
-
-Generate professional reports in:
-
-- 📄 PDF
-- 📊 Excel
-- 📁 CSV
-
----
-
-## 🔐 Authentication
-
-- Secure Login
-- Role-Based Access
-- Admin Dashboard
-- Manager Dashboard
-- User Dashboard
-
----
-
-## 🚨 Smart Business Alerts
-
-- Profit Alerts
-- Revenue Alerts
-- Inventory Alerts
-- Discount Alerts
-- KPI Monitoring
-- Business Health Score
-
----
-
-# 🖥 Dashboard Preview
-
-> Dashboard screenshots are not included in this repository yet. Add genuine screenshots here when available; do not use mockups as evidence of implemented functionality.
-
----
-
-# 🏗 Project Structure
-
-```text
-AI_Enterprise_Intelligence_Platform
-│
-├── app.py
-├── config.py
-├── requirements.txt
-│
-├── enterprise/
-│   ├── ai_engine/
-│   ├── auth/
-│   ├── pages/
-│   └── utils/
-│
-├── data/
-│   ├── raw/
-│   └── cleaned/
-│
-├── reports/
-├── logs/
-├── screenshots/
-└── notebooks/
-```
-
----
-
-# 🛠 Technology Stack
-
-| Category | Technologies |
-|-----------|--------------|
-| Language | Python |
-| Framework | Streamlit |
-| Data Analysis | Pandas, NumPy |
-| Visualization | Plotly |
-| Machine Learning | Scikit-Learn, Prophet |
-| AI | Google Gemini AI |
-| Reports | ReportLab |
-| Excel | OpenPyXL |
-| Version Control | Git & GitHub |
-
----
-
-# ⚙ Installation
-
-Clone the repository
-
+## Run locally
 ```bash
-git clone https://github.com/sharau09/AI_Enterprise_Intelligence_Platform.git
-cd AI_Enterprise_Intelligence_Platform
+python -m venv .venv
 ```
-
-Create virtual environment
-
-```bash
-python -m venv venv
-```
-
-Activate virtual environment
-
-### Windows
-
-```bash
-venv\Scripts\activate
-```
-
-### Linux / Mac
-
-```bash
-source venv/bin/activate
-```
-
-Install dependencies
-
+Activate the environment and install dependencies:
 ```bash
 pip install -r requirements.txt
 ```
+Set the API key and demo passwords as environment variables before starting the app.
 
-Run the application
-
-```bash
+**Windows PowerShell**
+```powershell
+$env:GEMINI_API_KEY='your-key'
+$env:DEMO_ADMIN_PASSWORD='set-a-strong-password'
+$env:DEMO_MANAGER_PASSWORD='set-a-strong-password'
+$env:DEMO_ANALYST_PASSWORD='set-a-strong-password'
 streamlit run app.py
 ```
 
----
+**macOS / Linux**
+```bash
+export GEMINI_API_KEY='your-key'
+export DEMO_ADMIN_PASSWORD='set-a-strong-password'
+export DEMO_MANAGER_PASSWORD='set-a-strong-password'
+export DEMO_ANALYST_PASSWORD='set-a-strong-password'
+streamlit run app.py
+```
 
-# 📂 Dataset
+The application now ships without default login passwords. If the environment variables are not set, the corresponding demo account cannot authenticate. This is not production authentication: use a managed identity provider, password hashing, session hardening, authorization checks on every action, and audit-log protection before any public or enterprise deployment.
 
-The project uses enterprise datasets including:
+## Data and AI limitations
+The committed datasets are project samples, not a live enterprise database. Gemini output is generated from KPI values supplied in the prompt; it is not an independently verified business forecast or source-grounded audit. Validate all generated recommendations. Forecast artifacts depend on the pipeline that created them and should be evaluated before operational use.
 
-- Orders
-- Customers
-- Products
-- Inventory
-- Marketing
-- Employees
+## Tech stack
+Python · Streamlit · Pandas · Plotly · Google Gemini API · scikit-learn/Prophet (where used) · ReportLab · OpenPyXL
 
----
-
-# 📈 Future Scope
-
-- Cloud Deployment
-- Real-Time Database
-- Email Notifications
-- Predictive Analytics
-- Mobile Dashboard
-- Multi-User Management
-- REST API Integration
-
----
-
-# 💼 Learning Outcomes
-
-✔ Business Intelligence
-
-✔ Data Analytics
-
-✔ Data Visualization
-
-✔ Machine Learning
-
-✔ AI Integration
-
-✔ Dashboard Development
-
-✔ Report Automation
-
-✔ Enterprise Analytics
-
----
-
-# 👨‍💻 Developer
-
-**Sharau Jagtap**
-
-🎓 MCA Student
-
-💻 Data Analyst | AI & ML Enthusiast
-
-📍 Pune, Maharashtra, India
-
----
-
-# ⭐ If you like this project
-
-Please consider giving this repository a ⭐ on GitHub!
-
----
-
-<div align="center">
-
-## 🚀 AI Enterprise Intelligence Platform
-
-### Making Business Decisions Smarter with Artificial Intelligence
-
-Made with ❤️ using Python, Streamlit, Plotly & Google Gemini AI
-
-</div>
+## Author
+**Sharau Jagtap** · [GitHub](https://github.com/sharau09)
