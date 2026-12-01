@@ -129,19 +129,7 @@ Generate professional reports in:
 
 # 🖥 Dashboard Preview
 
-> Add your screenshots here.
-
-```
-screenshots/
-│
-├── login.png
-├── dashboard.png
-├── ai_assistant.png
-├── reports.png
-├── forecast.png
-├── inventory.png
-├── customers.png
-```
+> Dashboard screenshots are not included in this repository yet. Add genuine screenshots here when available; do not use mockups as evidence of implemented functionality.
 
 ---
 
@@ -195,12 +183,6 @@ Clone the repository
 ```bash
 git clone https://github.com/sharau09/AI_Enterprise_Intelligence_Platform.git
 cd AI_Enterprise_Intelligence_Platform
-```
-
-Move into the project
-
-```bash
-cd AI-Enterprise-Intelligence-Platform
 ```
 
 Create virtual environment
